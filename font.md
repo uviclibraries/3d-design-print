@@ -21,7 +21,7 @@ NOTE: Results may vary based on fonts tried.
 3. Search for the text tool
 - Click on the magnifying glass in the toolbar on the far right of the screen. 
     -  Search for "text"
- <img src="images/text.png" style="float:right;width:250px" alt="search text">
+ <img src="images/search.png" style="float:right;width:250px" alt="search text">
     -  Drag the "custom font text" over to the build plate 
     -  You'll need a font that you like. You can look through various open source font foundries such as the ones listed here: [Death of Typography Resources](https://deathoftypography.com/resources-old/){:target="_blank"}. Download the TTF file.
     -  Use an online tool such as [Convertio](https://convertio.co/ttf-svg/){:target="_blank"}to convert the TTF file to SVG format.
