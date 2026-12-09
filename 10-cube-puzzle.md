@@ -1,7 +1,7 @@
 ---
 layout: default
-title: 10-Cube Puzzle
-nav_order: 12
+title: 11-Cube Puzzle
+nav_order: 13
 parent: Workshop Activities
 ---
 <img src="images/tinkercad-puzzle-07.png" style="float:right;width:200px;" alt="tinkercad logo"> 
