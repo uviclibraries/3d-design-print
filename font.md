@@ -26,7 +26,7 @@ NOTE: Results may vary based on fonts tried.
     -  You'll need a font that you like. You can look through various open source font foundries such as the ones listed here: [Death of Typography Resources](https://deathoftypography.com/resources-old/){:target="_blank"}. Download the TTF file.
     -  Use an online tool such as [Convertio](https://convertio.co/ttf-svg/){:target="_blank"}to convert the TTF file to SVG format.
     -  Back in TinkerCad click on the grey **Upload File** button in the Custom Font Text properties window, and then find and select the SVG file you just downloaded.
-   <img src="images/properties.png" style="float:right;width:250px" alt="text properties">
+   <img src="images/properties.png" style="float:right;width:450px" alt="text properties">
  
     -  To change the words in the text, use the text field in the Custom Font Text properties window. Some changes may take a moment to appear. 
 
